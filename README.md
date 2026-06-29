@@ -8,7 +8,7 @@ Dibuat oleh: **[@ridwanhakimr](https://github.com/ridwanhakimr)**
 
 ## 🚀 Fitur Mod
 - **Subtitle Dialog (Misi Utama & Sampingan):** Seluruh dialog dalam misi dan cutscene diterjemahkan ke Bahasa Indonesia.
-- **Hanya Subtitle Dialog:** Harap dicatat bahwa mod ini **hanya** menerjemahkan subtitle dialog percakapan saja. Bagian menu, antarmuka pengguna (UI), teks bantuan (*help text*), dan pengaturan game tetap menggunakan bahasa asli (Bahasa Inggris).
+- **Hanya Subtitle Dialog:** Harap dicatat bahwa mod ini **hanya** menerjemahkan subtitle dialog percakapan saja. Bagian menu, antarmuka pengguna (UI), dan pengaturan game tetap menggunakan bahasa asli (Bahasa Inggris).
 - **Penerjemahan Lokal:** Gaya bahasa percakapan disesuaikan agar natural namun tetap mempertahankan esensi cerita asli GTA San Andreas.
 
 ---
