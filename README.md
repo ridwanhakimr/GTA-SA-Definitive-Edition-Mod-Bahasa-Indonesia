@@ -1,15 +1,15 @@
 # GTA San Andreas The Definitive Edition - Mod Bahasa Indonesia 🇮🇩
 
-Mod translasi Bahasa Indonesia untuk **Grand Theft Auto: San Andreas – The Definitive Edition**. Mod ini menerjemahkan teks subtitle, menu, dan UI game ke dalam Bahasa Indonesia agar jalan cerita game dapat lebih mudah dipahami dan dinikmati.
+Mod translasi Bahasa Indonesia untuk **Grand Theft Auto: San Andreas – The Definitive Edition**. Mod ini **hanya** menerjemahkan teks subtitle dialog percakapan/misi game ke dalam Bahasa Indonesia agar jalan cerita game dapat lebih mudah dipahami dan dinikmati.
 
 Dibuat oleh: **[@ridwanhakimr](https://github.com/ridwanhakimr)**
 
 ---
 
 ## 🚀 Fitur Mod
-- **Subtitle Misi Utama & Sampingan:** Seluruh dialog misi utama dan sampingan diterjemahkan ke Bahasa Indonesia.
-- **Menu & UI:** Antarmuka pengguna (UI), menu utama, opsi pengaturan, dan petunjuk game (*help text*) dalam Bahasa Indonesia.
-- **Penerjemahan Lokal:** Gaya bahasa disesuaikan agar natural namun tetap mempertahankan esensi cerita asli GTA San Andreas.
+- **Subtitle Dialog (Misi Utama & Sampingan):** Seluruh dialog dalam misi dan cutscene diterjemahkan ke Bahasa Indonesia.
+- **Hanya Subtitle Dialog:** Harap dicatat bahwa mod ini **hanya** menerjemahkan subtitle dialog percakapan saja. Bagian menu, antarmuka pengguna (UI), teks bantuan (*help text*), dan pengaturan game tetap menggunakan bahasa asli (Bahasa Inggris).
+- **Penerjemahan Lokal:** Gaya bahasa percakapan disesuaikan agar natural namun tetap mempertahankan esensi cerita asli GTA San Andreas.
 
 ---
 
