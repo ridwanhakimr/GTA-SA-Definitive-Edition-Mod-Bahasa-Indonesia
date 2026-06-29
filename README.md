@@ -62,4 +62,18 @@ Jika Anda menemukan kesalahan penerjemahan (typo), kalimat yang kurang pas, atau
 - Silakan buka **[Issues](https://github.com/ridwanhakimr/GTA-SA-Definitive-Edition-Mod-Bahasa-Indonesia/issues)** untuk melaporkan bug.
 - Jika ingin membantu memperbaiki langsung, Anda bisa melakukan **Fork** repositori ini dan mengajukan **Pull Request**.
 
+---
+
+## ☕ Dukung Saya (Donasi)
+
+Mod ini **100% gratis** dan akan selalu gratis. Namun, jika Anda merasa terbantu dan ingin mendukung saya untuk terus mengembangkan mod ini, Anda bisa memberikan donasi sukarela melalui **QRIS** di bawah ini:
+
+<p align="center">
+  <img src="qris-donasi.png" alt="QRIS Donasi" width="300"/>
+</p>
+
+<p align="center"><i>Scan QRIS di atas menggunakan aplikasi e-wallet atau mobile banking Anda. Terima kasih banyak atas dukungannya! 🙏</i></p>
+
+---
+
 Terima kasih telah menggunakan mod ini! Selamat bermain! 🎮
